@@ -1,0 +1,24 @@
+# Build artifacts & compiled binaries
+build/
+*.exe
+*.dll
+*.so
+*.lib
+*.exp
+*.obj
+*.o
+*.pdb
+
+# Newly generated runtime outputs (keep results/original/ tracked)
+results/generated/
+figures/
+*.ncu-rep
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.env

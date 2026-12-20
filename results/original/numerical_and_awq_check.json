@@ -1,0 +1,96 @@
+{
+  "numerical_comparison": [
+    {
+      "M": 1,
+      "seed": 42,
+      "cublas_fp16_rel_l2": 0.0002775,
+      "cublas_fp16_max_abs": 0.0009727,
+      "w4a16_kernel_rel_l2": 0.0003862,
+      "w4a16_kernel_max_abs": 0.001107
+    },
+    {
+      "M": 1,
+      "seed": 123,
+      "cublas_fp16_rel_l2": 0.0002737,
+      "cublas_fp16_max_abs": 0.0007782,
+      "w4a16_kernel_rel_l2": 0.0003782,
+      "w4a16_kernel_max_abs": 0.0011749
+    },
+    {
+      "M": 1,
+      "seed": 777,
+      "cublas_fp16_rel_l2": 0.000275,
+      "cublas_fp16_max_abs": 0.0009871,
+      "w4a16_kernel_rel_l2": 0.0003794,
+      "w4a16_kernel_max_abs": 0.0009871
+    },
+    {
+      "M": 4,
+      "seed": 42,
+      "cublas_fp16_rel_l2": 0.0002784,
+      "cublas_fp16_max_abs": 0.000973,
+      "w4a16_kernel_rel_l2": 0.0003807,
+      "w4a16_kernel_max_abs": 0.0011069
+    },
+    {
+      "M": 4,
+      "seed": 123,
+      "cublas_fp16_rel_l2": 0.0002751,
+      "cublas_fp16_max_abs": 0.0011249,
+      "w4a16_kernel_rel_l2": 0.0003785,
+      "w4a16_kernel_max_abs": 0.0011744
+    },
+    {
+      "M": 4,
+      "seed": 777,
+      "cublas_fp16_rel_l2": 0.0002751,
+      "cublas_fp16_max_abs": 0.0009959,
+      "w4a16_kernel_rel_l2": 0.0003792,
+      "w4a16_kernel_max_abs": 0.001179
+    }
+  ],
+  "awq_clamp_order_comparison": [
+    {
+      "alpha": 0.0,
+      "ours_clamp_then_pow_rel_l2": 0.100677,
+      "official_pow_then_clamp_rel_l2": 0.100677,
+      "max_scale_diff": 0.0
+    },
+    {
+      "alpha": 0.2,
+      "ours_clamp_then_pow_rel_l2": 0.053465,
+      "official_pow_then_clamp_rel_l2": 0.053465,
+      "max_scale_diff": 0.0
+    },
+    {
+      "alpha": 0.35,
+      "ours_clamp_then_pow_rel_l2": 0.044224,
+      "official_pow_then_clamp_rel_l2": 0.044224,
+      "max_scale_diff": 0.0
+    },
+    {
+      "alpha": 0.5,
+      "ours_clamp_then_pow_rel_l2": 0.050066,
+      "official_pow_then_clamp_rel_l2": 0.050066,
+      "max_scale_diff": 0.0
+    },
+    {
+      "alpha": 0.75,
+      "ours_clamp_then_pow_rel_l2": 0.092836,
+      "official_pow_then_clamp_rel_l2": 0.092836,
+      "max_scale_diff": 0.0
+    },
+    {
+      "alpha": 0.95,
+      "ours_clamp_then_pow_rel_l2": 0.143553,
+      "official_pow_then_clamp_rel_l2": 0.143553,
+      "max_scale_diff": 0.0
+    },
+    {
+      "alpha": 1.0,
+      "ours_clamp_then_pow_rel_l2": 0.15385,
+      "official_pow_then_clamp_rel_l2": 0.15385,
+      "max_scale_diff": 0.0
+    }
+  ]
+}

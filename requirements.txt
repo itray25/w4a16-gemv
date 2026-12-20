@@ -1,0 +1,7 @@
+# Pure-CPU result analysis & figure regeneration (no GPU required)
+numpy>=1.24
+matplotlib>=3.7
+
+# Optional: required only for GPU quantization & 4-layer synthetic MLP scripts
+# Install matching CUDA build from https://pytorch.org/get-started/locally/
+# torch>=2.5.0
